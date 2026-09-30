@@ -4,7 +4,7 @@ subject_area,Subject area,true,,,,Subject Area
 broader_term,Broader term,true
 narrower_term,Narrower term,true
 related_term,Related terms,true
-exact_match,Exact match
+exact_match,Exact match,,true
 close_match,Close match
 location,,,true
 term_type,Term type,true
