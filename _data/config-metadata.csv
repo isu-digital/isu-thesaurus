@@ -18,7 +18,6 @@ latitude,Latitude,,,,,true
 longitude,Longitude,,,,,true
 geodetic_datum,Geodetic Datum
 subject_area,Subject area,true,,,
-parent_record,Current name,,,,
 broader_term,Broader term,,,,
 narrower_term,Narrower term,,,,
 related_term,Related terms,,,,
